@@ -20,6 +20,8 @@ Immer mit dem, was im DACH-Markt zählt: **DSGVO-Konformität, On-Premise-Fähig
 
 | Projekt | Was es zeigt |
 |---|---|
+| **[RAGOps Enterprise Copilot](https://github.com/ghostvenumai/ragops-enterprise-copilot)** | Lokal ausführbare Demo mit synthetischen Unternehmensdaten. Der Copilot durchsucht Dokumente und CRM-Daten, prüft Zugriffsrechte und Quellenangaben und verweigert Antworten, wenn Belege fehlen. |
+| **RAGOps Single** · In Entwicklung | Lokale PDF-Verarbeitung mit isolierter Textextraktion und OCR. Antworten lassen sich bis zur Originalseite zurückverfolgen. Unvollständig gelesene Seiten werden gekennzeichnet. Bisher nur mit synthetischen Dokumenten geprüft. |
 | **[KLARA – HR Knowledge Assistant](https://github.com/ghostvenumai/klara-hr-rag)** | RAG-Wissensassistent für HR-Teams: Hybrid-Retrieval (RRF), Query Rewriting, **Halluzinationserkennung ohne Extra-LLM-Call**, PII-Redaktion vor jedem Logging, RAGAS-Evaluation. FastAPI, vollständig offline demonstrierbar. |
 | **[LeadQualifier AI](https://github.com/ghostvenumai/LeadQualifier)** | Vollautomatische B2B-Lead-Qualifizierung: 5 Claude-Agents (Research, Scoring, Writer, Reviewer, Orchestrator), 12-Kriterien-Scoring, selbstlernender Feedback-Loop, asynchroner Webhook, Docker + CI. 99 Tests. |
 | **[GhostVenumAI Agents](https://github.com/ghostvenumai/ghostvenumaiagentsfinal)** | Defensive Netzwerkanalyse-Plattform mit autonomen Claude-Agents, RBAC, verschlüsseltem Secrets-Vault und Compliance-Ausrichtung (ISO 27001, DSGVO, BSI). |
